@@ -294,6 +294,8 @@ public sealed class MergeTool : ToolWindow
             actions.Children.Add(Icon("", "TK_Remove", () => _rows.RemoveAt(index)));
             DockPanel.SetDock(actions, Dock.Right);
             dock.Children.Add(actions);
+            // the range box lives on between rebuilds (it keeps what the user typed): detach it from the old row first
+            if (row.Range.Parent is Panel oldParent) oldParent.Children.Remove(row.Range);
             row.Range.Margin = new Thickness(8, 0, 4, 0);
             row.Range.ToolTip = Loc.T("TK_PagesHint");
             var rangeLabel = new TextBlock { Text = Loc.T("TK_Pages") + ":", VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(8, 0, 0, 0) };
