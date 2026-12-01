@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Rendering engine: PDFium via direct P/Invoke (native pdfium.dll x64 from bblanchon.PDFium.Win32). -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="bblanchon.PDFium.Win32" Version="160.0.8179" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\OmerPDF.Core\OmerPDF.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,99 @@
+<Window x:Class="OmerPDF.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:OmerPDF.App.ViewModels"
+        Title="Omer PDF" Width="1280" Height="820" MinWidth="720" MinHeight="480"
+        Background="{DynamicResource WindowBg}" Foreground="{DynamicResource TextBrush}"
+        FontFamily="{StaticResource UiFont}" FontSize="13"
+        WindowStartupLocation="CenterScreen" AllowDrop="True"
+        UseLayoutRounding="True" SnapsToDevicePixels="True" TextOptions.TextFormattingMode="Display">
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="40" ResizeBorderThickness="6" GlassFrameThickness="0" CornerRadius="0" UseAeroCaptionButtons="False"/>
+    </WindowChrome.WindowChrome>
+
+    <Grid x:Name="RootGrid">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- ================= Title bar with browser-style tabs ================= -->
+        <Grid x:Name="TitleBar" Background="{DynamicResource TitleBarBg}">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            <Image Source="Assets/logo.png" Width="20" Height="20" Margin="12,0,8,0" VerticalAlignment="Center" RenderOptions.BitmapScalingMode="HighQuality"/>
+
+            <!-- tabs + new tab button -->
+            <DockPanel Grid.Column="1" LastChildFill="False">
+                <ScrollViewer x:Name="TabScroller" DockPanel.Dock="Left" HorizontalScrollBarVisibility="Hidden" VerticalScrollBarVisibility="Disabled"
+                              WindowChrome.IsHitTestVisibleInChrome="True" MaxWidth="{Binding ActualWidth, RelativeSource={RelativeSource AncestorType=DockPanel}}">
+                    <ItemsControl x:Name="TabStrip">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate><StackPanel Orientation="Horizontal"/></ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate DataType="{x:Type vm:TabViewModel}">
+                                <Border x:Name="TabBorder" Height="34" Margin="0,6,2,0" CornerRadius="8,8,0,0" Padding="10,0,4,0"
+                                        MinWidth="120" MaxWidth="230" Background="Transparent" Cursor="Hand" ToolTip="{Binding ToolTip}"
+                                        MouseLeftButtonDown="Tab_MouseDown" MouseMove="Tab_MouseMove" MouseUp="Tab_MouseUp" Tag="{Binding}">
+                                    <DockPanel>
+                                        <TextBlock DockPanel.Dock="Left" Text="{Binding Icon}" FontFamily="{StaticResource IconFont}" FontSize="13"
+                                                   VerticalAlignment="Center" Margin="0,0,8,0" Foreground="{DynamicResource AccentBrush}"/>
+                                        <Button DockPanel.Dock="Right" x:Name="CloseBtn" Content="&#xE711;" FontFamily="{StaticResource IconFont}" FontSize="9"
+                                                Width="22" Height="22" Padding="0" Margin="6,0,0,0" Click="CloseTab_Click" Tag="{Binding}"
+                                                ToolTip="{DynamicResource Tab_Close}"/>
+                                        <TextBlock DockPanel.Dock="Right" Text="&#x25CF;" FontSize="10" Margin="6,0,0,0" VerticalAlignment="Center"
+                                                   Foreground="{DynamicResource AccentBrush}" x:Name="Dot" Visibility="Collapsed"/>
+                                        <TextBlock Text="{Binding Title}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+                                    </DockPanel>
+                                </Border>
+                                <DataTemplate.Triggers>
+                                    <DataTrigger Binding="{Binding IsModified}" Value="True">
+                                        <Setter TargetName="Dot" Property="Visibility" Value="Visible"/>
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding IsSelected}" Value="True">
+                                        <Setter TargetName="TabBorder" Property="Background" Value="{DynamicResource TabActiveBg}"/>
+                                    </DataTrigger>
+                                    <Trigger SourceName="TabBorder" Property="IsMouseOver" Value="True">
+                                        <Setter TargetName="TabBorder" Property="Background" Value="{DynamicResource HoverBg}"/>
+                                    </Trigger>
+                                </DataTemplate.Triggers>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </ScrollViewer>
+                <Button DockPanel.Dock="Left" Style="{StaticResource Btn.Icon}" Content="&#xE710;" Margin="4,4,0,0" Width="30" Height="30"
+                        WindowChrome.IsHitTestVisibleInChrome="True" Click="NewTab_Click" ToolTip="{DynamicResource Tab_NewTab}"/>
+            </DockPanel>
+
+            <!-- global actions -->
+            <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,6,0" WindowChrome.IsHitTestVisibleInChrome="True">
+                <Button x:Name="LangButton" Content="{DynamicResource Tb_Language}" ToolTip="{DynamicResource Tb_LanguageTip}" Click="Language_Click"
+                        Padding="10,4" Margin="0,0,2,0" FontWeight="SemiBold"/>
+                <Button x:Name="ThemeButton" Style="{StaticResource Btn.Icon}" Content="&#xE793;" ToolTip="{DynamicResource Tb_Theme}" Click="Theme_Click"/>
+                <Button Style="{StaticResource Btn.Icon}" Content="&#xE713;" ToolTip="{DynamicResource Tb_Settings}" Click="Settings_Click"/>
+            </StackPanel>
+
+            <!-- caption buttons (always LTR order like Windows) -->
+            <StackPanel Grid.Column="3" Orientation="Horizontal" FlowDirection="LeftToRight" WindowChrome.IsHitTestVisibleInChrome="True">
+                <Button Style="{StaticResource Btn.Caption}" Content="&#xE921;" Click="Minimize_Click"/>
+                <Button x:Name="MaxButton" Style="{StaticResource Btn.Caption}" Content="&#xE922;" Click="Maximize_Click"/>
+                <Button Style="{StaticResource Btn.CaptionClose}" Content="&#xE8BB;" Click="Close_Click"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- ================= Tab content: one live view per tab, only the selected one visible ================= -->
+        <Grid x:Name="TabHost" Grid.Row="1"/>
+
+        <!-- toast -->
+        <Border x:Name="Toast" Grid.Row="1" VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0,0,0,36"
+                Background="{DynamicResource Surface2Bg}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1"
+                CornerRadius="8" Padding="16,9" Visibility="Collapsed" IsHitTestVisible="False">
+            <TextBlock x:Name="ToastText"/>
+        </Border>
+    </Grid>
+</Window>

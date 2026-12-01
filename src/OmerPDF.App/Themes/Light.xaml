@@ -1,0 +1,24 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Light palette -->
+    <SolidColorBrush x:Key="WindowBg" Color="#F3F4F6"/>
+    <SolidColorBrush x:Key="TitleBarBg" Color="#E6E8EC"/>
+    <SolidColorBrush x:Key="SurfaceBg" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="Surface2Bg" Color="#F0F2F5"/>
+    <SolidColorBrush x:Key="HoverBg" Color="#E4E7EB"/>
+    <SolidColorBrush x:Key="PressedBg" Color="#D6DAE0"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="#DADDE2"/>
+    <SolidColorBrush x:Key="TextBrush" Color="#1F2328"/>
+    <SolidColorBrush x:Key="TextDimBrush" Color="#5F6670"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#D93A42"/>
+    <SolidColorBrush x:Key="AccentHoverBrush" Color="#E8505A"/>
+    <SolidColorBrush x:Key="AccentSoftBrush" Color="#26D93A42"/>
+    <SolidColorBrush x:Key="OnAccentBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="ViewerBg" Color="#E2E5E9"/>
+    <SolidColorBrush x:Key="TabActiveBg" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="ScrollThumb" Color="#B9BEC6"/>
+    <SolidColorBrush x:Key="DangerBrush" Color="#D93A42"/>
+    <SolidColorBrush x:Key="SuccessBrush" Color="#1F9D62"/>
+    <SolidColorBrush x:Key="ShadowBrush" Color="#000000"/>
+    <Color x:Key="ShadowColor">#55000000</Color>
+</ResourceDictionary>

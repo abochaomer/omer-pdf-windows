@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>OmerPDF</AssemblyName>
+    <RootNamespace>OmerPDF.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\omerpdf.ico</ApplicationIcon>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\OmerPDF.Core\OmerPDF.Core.csproj" />
+    <ProjectReference Include="..\OmerPDF.Rendering\OmerPDF.Rendering.csproj" />
+    <ProjectReference Include="..\OmerPDF.Editing\OmerPDF.Editing.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\**\*.png" />
+    <Resource Include="Assets\omerpdf.ico" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,314 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <!-- English UI strings. Generated from one table so both languages always have the same keys. -->
+    <sys:String x:Key="AppName" xml:space="preserve">Omer PDF</sys:String>
+    <sys:String x:Key="Tab_Home" xml:space="preserve">Home</sys:String>
+    <sys:String x:Key="Tab_NewTab" xml:space="preserve">New tab</sys:String>
+    <sys:String x:Key="Tab_Close" xml:space="preserve">Close tab</sys:String>
+    <sys:String x:Key="Tab_CloseOthers" xml:space="preserve">Close other tabs</sys:String>
+    <sys:String x:Key="Home_Welcome" xml:space="preserve">Welcome back</sys:String>
+    <sys:String x:Key="Home_Subtitle" xml:space="preserve">Fast, offline PDF reader and toolkit</sys:String>
+    <sys:String x:Key="Home_OpenFile" xml:space="preserve">Open PDF</sys:String>
+    <sys:String x:Key="Home_Recent" xml:space="preserve">Recent files</sys:String>
+    <sys:String x:Key="Home_Pinned" xml:space="preserve">Pinned</sys:String>
+    <sys:String x:Key="Home_NoRecent" xml:space="preserve">No recent files yet. Open a PDF or drop one here.</sys:String>
+    <sys:String x:Key="Home_DropHere" xml:space="preserve">Drop PDF files here to open them</sys:String>
+    <sys:String x:Key="Home_Tools" xml:space="preserve">PDF tools</sys:String>
+    <sys:String x:Key="Home_Pin" xml:space="preserve">Pin</sys:String>
+    <sys:String x:Key="Home_Unpin" xml:space="preserve">Unpin</sys:String>
+    <sys:String x:Key="Home_Remove" xml:space="preserve">Remove from list</sys:String>
+    <sys:String x:Key="Home_ShowInFolder" xml:space="preserve">Show in folder</sys:String>
+    <sys:String x:Key="Home_LastRead" xml:space="preserve">Page {0} of {1}</sys:String>
+    <sys:String x:Key="Home_Missing" xml:space="preserve">File not found</sys:String>
+    <sys:String x:Key="Home_Search" xml:space="preserve">Filter recent files…</sys:String>
+    <sys:String x:Key="Tool_Merge" xml:space="preserve">Merge PDFs</sys:String>
+    <sys:String x:Key="Tool_Merge_Desc" xml:space="preserve">Combine several PDFs into one</sys:String>
+    <sys:String x:Key="Tool_Split" xml:space="preserve">Split / Extract</sys:String>
+    <sys:String x:Key="Tool_Split_Desc" xml:space="preserve">Split by ranges or every N pages</sys:String>
+    <sys:String x:Key="Tool_ImagesToPdf" xml:space="preserve">Images to PDF</sys:String>
+    <sys:String x:Key="Tool_ImagesToPdf_Desc" xml:space="preserve">JPG, PNG, WebP into a single PDF</sys:String>
+    <sys:String x:Key="Tool_PdfToImages" xml:space="preserve">PDF to Images</sys:String>
+    <sys:String x:Key="Tool_PdfToImages_Desc" xml:space="preserve">Export pages as PNG or JPG</sys:String>
+    <sys:String x:Key="Tool_Compress" xml:space="preserve">Compress PDF</sys:String>
+    <sys:String x:Key="Tool_Compress_Desc" xml:space="preserve">Reduce file size</sys:String>
+    <sys:String x:Key="Tool_Organize" xml:space="preserve">Organize Pages</sys:String>
+    <sys:String x:Key="Tool_Organize_Desc" xml:space="preserve">Reorder, rotate, duplicate, delete</sys:String>
+    <sys:String x:Key="Tool_Security" xml:space="preserve">Password</sys:String>
+    <sys:String x:Key="Tool_Security_Desc" xml:space="preserve">Protect or unlock a PDF</sys:String>
+    <sys:String x:Key="Tb_Open" xml:space="preserve">Open (Ctrl+O)</sys:String>
+    <sys:String x:Key="Tb_Save" xml:space="preserve">Save (Ctrl+S)</sys:String>
+    <sys:String x:Key="Tb_SaveAs" xml:space="preserve">Save as… (Ctrl+Shift+S)</sys:String>
+    <sys:String x:Key="Tb_Print" xml:space="preserve">Print (Ctrl+P)</sys:String>
+    <sys:String x:Key="Tb_Undo" xml:space="preserve">Undo (Ctrl+Z)</sys:String>
+    <sys:String x:Key="Tb_Redo" xml:space="preserve">Redo (Ctrl+Y)</sys:String>
+    <sys:String x:Key="Tb_ZoomIn" xml:space="preserve">Zoom in (Ctrl +)</sys:String>
+    <sys:String x:Key="Tb_ZoomOut" xml:space="preserve">Zoom out (Ctrl -)</sys:String>
+    <sys:String x:Key="Tb_FitWidth" xml:space="preserve">Fit width</sys:String>
+    <sys:String x:Key="Tb_FitPage" xml:space="preserve">Fit page</sys:String>
+    <sys:String x:Key="Tb_PrevPage" xml:space="preserve">Previous page</sys:String>
+    <sys:String x:Key="Tb_NextPage" xml:space="preserve">Next page</sys:String>
+    <sys:String x:Key="Tb_Of" xml:space="preserve">of {0}</sys:String>
+    <sys:String x:Key="Tb_ReadingMode" xml:space="preserve">Reading mode</sys:String>
+    <sys:String x:Key="Mode_Normal" xml:space="preserve">Normal</sys:String>
+    <sys:String x:Key="Mode_Dark" xml:space="preserve">Smart Dark</sys:String>
+    <sys:String x:Key="Mode_Sepia" xml:space="preserve">Sepia (eye care)</sys:String>
+    <sys:String x:Key="Tb_Rotate" xml:space="preserve">Rotate view</sys:String>
+    <sys:String x:Key="Tb_Search" xml:space="preserve">Search (Ctrl+F)</sys:String>
+    <sys:String x:Key="Tb_Annotate" xml:space="preserve">Annotate &amp; sign</sys:String>
+    <sys:String x:Key="Tb_Sidebar" xml:space="preserve">Sidebar</sys:String>
+    <sys:String x:Key="Tb_Layout" xml:space="preserve">Page layout</sys:String>
+    <sys:String x:Key="Layout_Continuous" xml:space="preserve">Continuous scroll</sys:String>
+    <sys:String x:Key="Layout_Single" xml:space="preserve">Single page</sys:String>
+    <sys:String x:Key="Layout_Spread" xml:space="preserve">Two-page spread (book)</sys:String>
+    <sys:String x:Key="Tb_FullScreen" xml:space="preserve">Full screen (F11)</sys:String>
+    <sys:String x:Key="Tb_More" xml:space="preserve">More</sys:String>
+    <sys:String x:Key="Tb_Settings" xml:space="preserve">Settings</sys:String>
+    <sys:String x:Key="Tb_Tools" xml:space="preserve">PDF tools</sys:String>
+    <sys:String x:Key="Tb_Language" xml:space="preserve">العربية</sys:String>
+    <sys:String x:Key="Tb_LanguageTip" xml:space="preserve">Switch to Arabic</sys:String>
+    <sys:String x:Key="Tb_Theme" xml:space="preserve">Toggle light / dark theme</sys:String>
+    <sys:String x:Key="Tb_Properties" xml:space="preserve">Document info</sys:String>
+    <sys:String x:Key="Side_Thumbs" xml:space="preserve">Pages</sys:String>
+    <sys:String x:Key="Side_Outline" xml:space="preserve">Bookmarks</sys:String>
+    <sys:String x:Key="Side_Annots" xml:space="preserve">Annotations</sys:String>
+    <sys:String x:Key="Side_NoOutline" xml:space="preserve">This document has no bookmarks.</sys:String>
+    <sys:String x:Key="Side_NoAnnots" xml:space="preserve">No annotations yet.</sys:String>
+    <sys:String x:Key="Thumb_RotateCW" xml:space="preserve">Rotate right 90°</sys:String>
+    <sys:String x:Key="Thumb_RotateCCW" xml:space="preserve">Rotate left 90°</sys:String>
+    <sys:String x:Key="Thumb_Delete" xml:space="preserve">Delete page</sys:String>
+    <sys:String x:Key="Thumb_Duplicate" xml:space="preserve">Duplicate page</sys:String>
+    <sys:String x:Key="Thumb_Extract" xml:space="preserve">Extract page to new PDF…</sys:String>
+    <sys:String x:Key="Search_Placeholder" xml:space="preserve">Find in document</sys:String>
+    <sys:String x:Key="Search_MatchCase" xml:space="preserve">Match case</sys:String>
+    <sys:String x:Key="Search_NoResults" xml:space="preserve">No results</sys:String>
+    <sys:String x:Key="Search_Count" xml:space="preserve">{0} / {1}</sys:String>
+    <sys:String x:Key="Search_Searching" xml:space="preserve">Searching…</sys:String>
+    <sys:String x:Key="Ctx_Copy" xml:space="preserve">Copy</sys:String>
+    <sys:String x:Key="Ctx_SearchWeb" xml:space="preserve">Search the web</sys:String>
+    <sys:String x:Key="Ctx_Highlight" xml:space="preserve">Highlight</sys:String>
+    <sys:String x:Key="Ctx_Underline" xml:space="preserve">Underline</sys:String>
+    <sys:String x:Key="Ctx_Strike" xml:space="preserve">Strikethrough</sys:String>
+    <sys:String x:Key="Ctx_SelectAll" xml:space="preserve">Select all on page</sys:String>
+    <sys:String x:Key="Ctx_AddNote" xml:space="preserve">Add note here</sys:String>
+    <sys:String x:Key="Ann_Select" xml:space="preserve">Select</sys:String>
+    <sys:String x:Key="Ann_Highlight" xml:space="preserve">Highlight</sys:String>
+    <sys:String x:Key="Ann_Underline" xml:space="preserve">Underline</sys:String>
+    <sys:String x:Key="Ann_Strike" xml:space="preserve">Strikethrough</sys:String>
+    <sys:String x:Key="Ann_Note" xml:space="preserve">Sticky note</sys:String>
+    <sys:String x:Key="Ann_Pen" xml:space="preserve">Pen</sys:String>
+    <sys:String x:Key="Ann_Eraser" xml:space="preserve">Eraser</sys:String>
+    <sys:String x:Key="Ann_Text" xml:space="preserve">Text box</sys:String>
+    <sys:String x:Key="Ann_Rect" xml:space="preserve">Rectangle</sys:String>
+    <sys:String x:Key="Ann_Ellipse" xml:space="preserve">Circle</sys:String>
+    <sys:String x:Key="Ann_Arrow" xml:space="preserve">Arrow</sys:String>
+    <sys:String x:Key="Ann_Line" xml:space="preserve">Line</sys:String>
+    <sys:String x:Key="Ann_Signature" xml:space="preserve">Signature / stamp</sys:String>
+    <sys:String x:Key="Ann_Color" xml:space="preserve">Color</sys:String>
+    <sys:String x:Key="Ann_Thickness" xml:space="preserve">Thickness</sys:String>
+    <sys:String x:Key="Ann_FontSize" xml:space="preserve">Font size</sys:String>
+    <sys:String x:Key="Ann_Delete" xml:space="preserve">Delete</sys:String>
+    <sys:String x:Key="Ann_NotePlaceholder" xml:space="preserve">Write a note…</sys:String>
+    <sys:String x:Key="Ann_TextPlaceholder" xml:space="preserve">Type here</sys:String>
+    <sys:String x:Key="Ann_Hint_Highlight" xml:space="preserve">Drag over text to highlight it</sys:String>
+    <sys:String x:Key="Ann_Hint_Note" xml:space="preserve">Click anywhere on the page to add a note</sys:String>
+    <sys:String x:Key="Ann_Hint_Pen" xml:space="preserve">Draw freely on the page</sys:String>
+    <sys:String x:Key="Ann_Hint_Eraser" xml:space="preserve">Click a drawing or shape to erase it</sys:String>
+    <sys:String x:Key="Ann_Hint_Text" xml:space="preserve">Click where the text should go</sys:String>
+    <sys:String x:Key="Ann_Hint_Shape" xml:space="preserve">Drag to draw the shape</sys:String>
+    <sys:String x:Key="Ann_Hint_Select" xml:space="preserve">Click an annotation to select, move or resize it</sys:String>
+    <sys:String x:Key="Ann_Hint_Sign" xml:space="preserve">Click on the page to place the signature</sys:String>
+    <sys:String x:Key="Ann_Kind_Highlight" xml:space="preserve">Highlight</sys:String>
+    <sys:String x:Key="Ann_Kind_Underline" xml:space="preserve">Underline</sys:String>
+    <sys:String x:Key="Ann_Kind_Strike" xml:space="preserve">Strikethrough</sys:String>
+    <sys:String x:Key="Ann_Kind_Note" xml:space="preserve">Note</sys:String>
+    <sys:String x:Key="Ann_Kind_Ink" xml:space="preserve">Drawing</sys:String>
+    <sys:String x:Key="Ann_Kind_Text" xml:space="preserve">Text</sys:String>
+    <sys:String x:Key="Ann_Kind_Rect" xml:space="preserve">Rectangle</sys:String>
+    <sys:String x:Key="Ann_Kind_Ellipse" xml:space="preserve">Circle</sys:String>
+    <sys:String x:Key="Ann_Kind_Arrow" xml:space="preserve">Arrow</sys:String>
+    <sys:String x:Key="Ann_Kind_Line" xml:space="preserve">Line</sys:String>
+    <sys:String x:Key="Ann_Kind_Image" xml:space="preserve">Signature / stamp</sys:String>
+    <sys:String x:Key="Ann_Page" xml:space="preserve">Page {0}</sys:String>
+    <sys:String x:Key="Sig_Title" xml:space="preserve">Signatures &amp; stamps</sys:String>
+    <sys:String x:Key="Sig_Draw" xml:space="preserve">Draw a new signature</sys:String>
+    <sys:String x:Key="Sig_Import" xml:space="preserve">Import PNG / image…</sys:String>
+    <sys:String x:Key="Sig_Clear" xml:space="preserve">Clear</sys:String>
+    <sys:String x:Key="Sig_Save" xml:space="preserve">Save signature</sys:String>
+    <sys:String x:Key="Sig_Saved" xml:space="preserve">Saved signatures (click to place)</sys:String>
+    <sys:String x:Key="Sig_Empty" xml:space="preserve">No saved signatures yet.</sys:String>
+    <sys:String x:Key="Sig_Delete" xml:space="preserve">Delete</sys:String>
+    <sys:String x:Key="Sig_Hint" xml:space="preserve">Sign here with your mouse, pen or finger</sys:String>
+    <sys:String x:Key="Sig_Ink" xml:space="preserve">Ink</sys:String>
+    <sys:String x:Key="Dlg_OK" xml:space="preserve">OK</sys:String>
+    <sys:String x:Key="Dlg_Cancel" xml:space="preserve">Cancel</sys:String>
+    <sys:String x:Key="Dlg_Close" xml:space="preserve">Close</sys:String>
+    <sys:String x:Key="Dlg_Yes" xml:space="preserve">Yes</sys:String>
+    <sys:String x:Key="Dlg_No" xml:space="preserve">No</sys:String>
+    <sys:String x:Key="Dlg_Save" xml:space="preserve">Save</sys:String>
+    <sys:String x:Key="Dlg_DontSave" xml:space="preserve">Don't save</sys:String>
+    <sys:String x:Key="Dlg_UnsavedTitle" xml:space="preserve">Unsaved changes</sys:String>
+    <sys:String x:Key="Dlg_UnsavedMsg" xml:space="preserve">Do you want to save the changes to &quot;{0}&quot;?</sys:String>
+    <sys:String x:Key="Dlg_Error" xml:space="preserve">Error</sys:String>
+    <sys:String x:Key="Dlg_OpenFailed" xml:space="preserve">Could not open &quot;{0}&quot;.&#10;{1}</sys:String>
+    <sys:String x:Key="Dlg_SaveFailed" xml:space="preserve">Could not save the file.&#10;{0}</sys:String>
+    <sys:String x:Key="Dlg_PdfFilter" xml:space="preserve">PDF files (*.pdf)|*.pdf</sys:String>
+    <sys:String x:Key="Dlg_ImageFilter" xml:space="preserve">Images (*.jpg;*.jpeg;*.png;*.webp;*.bmp;*.tif;*.tiff)|*.jpg;*.jpeg;*.png;*.webp;*.bmp;*.tif;*.tiff</sys:String>
+    <sys:String x:Key="Pwd_Title" xml:space="preserve">Password required</sys:String>
+    <sys:String x:Key="Pwd_Prompt" xml:space="preserve">&quot;{0}&quot; is protected. Enter the password to open it.</sys:String>
+    <sys:String x:Key="Pwd_Wrong" xml:space="preserve">Incorrect password. Try again.</sys:String>
+    <sys:String x:Key="Pwd_Open" xml:space="preserve">Open</sys:String>
+    <sys:String x:Key="Status_Saved" xml:space="preserve">Saved</sys:String>
+    <sys:String x:Key="Status_Copied" xml:space="preserve">Copied to clipboard</sys:String>
+    <sys:String x:Key="Status_Ready" xml:space="preserve">Ready</sys:String>
+    <sys:String x:Key="Status_Pages" xml:space="preserve">{0} pages</sys:String>
+    <sys:String x:Key="Status_Modified" xml:space="preserve">Modified</sys:String>
+    <sys:String x:Key="Status_Encrypted" xml:space="preserve">Password protected</sys:String>
+    <sys:String x:Key="Set_Title" xml:space="preserve">Settings</sys:String>
+    <sys:String x:Key="Set_General" xml:space="preserve">General</sys:String>
+    <sys:String x:Key="Set_Language" xml:space="preserve">Language</sys:String>
+    <sys:String x:Key="Set_Theme" xml:space="preserve">Theme</sys:String>
+    <sys:String x:Key="Theme_Dark" xml:space="preserve">Dark</sys:String>
+    <sys:String x:Key="Theme_Light" xml:space="preserve">Light</sys:String>
+    <sys:String x:Key="Set_Reading" xml:space="preserve">Reading</sys:String>
+    <sys:String x:Key="Set_DefaultMode" xml:space="preserve">Default reading mode</sys:String>
+    <sys:String x:Key="Set_DefaultZoom" xml:space="preserve">Default zoom</sys:String>
+    <sys:String x:Key="Set_DefaultLayout" xml:space="preserve">Default page layout</sys:String>
+    <sys:String x:Key="Set_Remember" xml:space="preserve">Remember last page, zoom and position for each file</sys:String>
+    <sys:String x:Key="Set_ClearRecent" xml:space="preserve">Clear recent files</sys:String>
+    <sys:String x:Key="Set_ClearedRecent" xml:space="preserve">Recent files cleared.</sys:String>
+    <sys:String x:Key="Set_System" xml:space="preserve">System</sys:String>
+    <sys:String x:Key="Set_DefaultViewer" xml:space="preserve">Set as default PDF viewer</sys:String>
+    <sys:String x:Key="Set_DefaultViewerDone" xml:space="preserve">Omer PDF is registered for .pdf files. Windows will now ask you to confirm the default app — choose Omer PDF.</sys:String>
+    <sys:String x:Key="Set_About" xml:space="preserve">About</sys:String>
+    <sys:String x:Key="Set_Version" xml:space="preserve">Version {0}</sys:String>
+    <sys:String x:Key="Lang_Arabic" xml:space="preserve">العربية</sys:String>
+    <sys:String x:Key="Lang_English" xml:space="preserve">English</sys:String>
+    <sys:String x:Key="Zoom_FitWidth" xml:space="preserve">Fit width</sys:String>
+    <sys:String x:Key="Zoom_FitPage" xml:space="preserve">Fit page</sys:String>
+    <sys:String x:Key="Zoom_100" xml:space="preserve">100%</sys:String>
+    <sys:String x:Key="Fs_Exit" xml:space="preserve">Exit full screen (Esc)</sys:String>
+    <sys:String x:Key="Info_Title" xml:space="preserve">Document information</sys:String>
+    <sys:String x:Key="Info_File" xml:space="preserve">File</sys:String>
+    <sys:String x:Key="Info_Size" xml:space="preserve">Size</sys:String>
+    <sys:String x:Key="Info_Pages" xml:space="preserve">Pages</sys:String>
+    <sys:String x:Key="Info_PageSize" xml:space="preserve">Page size</sys:String>
+    <sys:String x:Key="Info_Encrypted" xml:space="preserve">Encrypted</sys:String>
+    <sys:String x:Key="TK_AddFiles" xml:space="preserve">Add files…</sys:String>
+    <sys:String x:Key="TK_AddImages" xml:space="preserve">Add images…</sys:String>
+    <sys:String x:Key="TK_Remove" xml:space="preserve">Remove</sys:String>
+    <sys:String x:Key="TK_Clear" xml:space="preserve">Clear</sys:String>
+    <sys:String x:Key="TK_MoveUp" xml:space="preserve">Move up</sys:String>
+    <sys:String x:Key="TK_MoveDown" xml:space="preserve">Move down</sys:String>
+    <sys:String x:Key="TK_Pages" xml:space="preserve">Pages</sys:String>
+    <sys:String x:Key="TK_PagesHint" xml:space="preserve">All pages, or e.g. 1-3, 5, 8-10</sys:String>
+    <sys:String x:Key="TK_AllPages" xml:space="preserve">All</sys:String>
+    <sys:String x:Key="TK_DropFiles" xml:space="preserve">Drag &amp; drop files here, then drag rows to reorder</sys:String>
+    <sys:String x:Key="TK_Run" xml:space="preserve">Run</sys:String>
+    <sys:String x:Key="TK_Merge" xml:space="preserve">Merge</sys:String>
+    <sys:String x:Key="TK_Split" xml:space="preserve">Split</sys:String>
+    <sys:String x:Key="TK_Convert" xml:space="preserve">Convert</sys:String>
+    <sys:String x:Key="TK_Export" xml:space="preserve">Export</sys:String>
+    <sys:String x:Key="TK_Compress" xml:space="preserve">Compress</sys:String>
+    <sys:String x:Key="TK_Apply" xml:space="preserve">Apply</sys:String>
+    <sys:String x:Key="TK_Working" xml:space="preserve">Working…</sys:String>
+    <sys:String x:Key="TK_Done" xml:space="preserve">Done. Saved to:&#10;{0}</sys:String>
+    <sys:String x:Key="TK_DoneMany" xml:space="preserve">Done. {0} files saved to:&#10;{1}</sys:String>
+    <sys:String x:Key="TK_OpenResult" xml:space="preserve">Open result</sys:String>
+    <sys:String x:Key="TK_ShowFolder" xml:space="preserve">Show in folder</sys:String>
+    <sys:String x:Key="TK_NeedFiles" xml:space="preserve">Add at least {0} file(s) first.</sys:String>
+    <sys:String x:Key="TK_PageCount" xml:space="preserve">{0} pages</sys:String>
+    <sys:String x:Key="TK_SourceFile" xml:space="preserve">Source PDF</sys:String>
+    <sys:String x:Key="TK_Browse" xml:space="preserve">Browse…</sys:String>
+    <sys:String x:Key="TK_SplitByRanges" xml:space="preserve">By page ranges (each range → one file)</sys:String>
+    <sys:String x:Key="TK_SplitEvery" xml:space="preserve">Every N pages</sys:String>
+    <sys:String x:Key="TK_SplitExtract" xml:space="preserve">Extract selected pages into one file</sys:String>
+    <sys:String x:Key="TK_SplitEachPage" xml:space="preserve">Every page as a separate file</sys:String>
+    <sys:String x:Key="TK_Ranges" xml:space="preserve">Ranges</sys:String>
+    <sys:String x:Key="TK_N" xml:space="preserve">N</sys:String>
+    <sys:String x:Key="TK_OutputFolder" xml:space="preserve">Output folder</sys:String>
+    <sys:String x:Key="TK_PageSize" xml:space="preserve">Page size</sys:String>
+    <sys:String x:Key="TK_A4" xml:space="preserve">A4</sys:String>
+    <sys:String x:Key="TK_Letter" xml:space="preserve">Letter</sys:String>
+    <sys:String x:Key="TK_FitImage" xml:space="preserve">Fit to image</sys:String>
+    <sys:String x:Key="TK_Margin" xml:space="preserve">Margin</sys:String>
+    <sys:String x:Key="TK_MarginNone" xml:space="preserve">None</sys:String>
+    <sys:String x:Key="TK_MarginSmall" xml:space="preserve">Small</sys:String>
+    <sys:String x:Key="TK_MarginLarge" xml:space="preserve">Large</sys:String>
+    <sys:String x:Key="TK_Orientation" xml:space="preserve">Orientation</sys:String>
+    <sys:String x:Key="TK_Auto" xml:space="preserve">Auto</sys:String>
+    <sys:String x:Key="TK_Portrait" xml:space="preserve">Portrait</sys:String>
+    <sys:String x:Key="TK_Landscape" xml:space="preserve">Landscape</sys:String>
+    <sys:String x:Key="TK_Format" xml:space="preserve">Format</sys:String>
+    <sys:String x:Key="TK_Dpi" xml:space="preserve">Resolution (DPI)</sys:String>
+    <sys:String x:Key="TK_Quality" xml:space="preserve">JPG quality</sys:String>
+    <sys:String x:Key="TK_Level" xml:space="preserve">Compression level</sys:String>
+    <sys:String x:Key="TK_Low" xml:space="preserve">Low (best quality)</sys:String>
+    <sys:String x:Key="TK_Medium" xml:space="preserve">Medium (recommended)</sys:String>
+    <sys:String x:Key="TK_High" xml:space="preserve">High (smallest file)</sys:String>
+    <sys:String x:Key="TK_SizeResult" xml:space="preserve">Before: {0}   After: {1}   ({2}% smaller)</sys:String>
+    <sys:String x:Key="TK_SizeNoGain" xml:space="preserve">Before: {0}   After: {1}   — the file was already well compressed</sys:String>
+    <sys:String x:Key="TK_Protect" xml:space="preserve">Add password</sys:String>
+    <sys:String x:Key="TK_Unprotect" xml:space="preserve">Remove password</sys:String>
+    <sys:String x:Key="TK_NewPassword" xml:space="preserve">New password</sys:String>
+    <sys:String x:Key="TK_ConfirmPassword" xml:space="preserve">Confirm password</sys:String>
+    <sys:String x:Key="TK_CurrentPassword" xml:space="preserve">Current password</sys:String>
+    <sys:String x:Key="TK_PwdMismatch" xml:space="preserve">The passwords do not match.</sys:String>
+    <sys:String x:Key="TK_PwdEmpty" xml:space="preserve">Please enter a password.</sys:String>
+    <sys:String x:Key="TK_NotEncrypted" xml:space="preserve">This PDF is not password protected.</sys:String>
+    <sys:String x:Key="TK_Organize_Hint" xml:space="preserve">Drag pages to reorder. Select pages, then rotate, duplicate or delete.</sys:String>
+    <sys:String x:Key="TK_SaveAs" xml:space="preserve">Save as…</sys:String>
+    <sys:String x:Key="TK_SelectAll" xml:space="preserve">Select all</sys:String>
+    <sys:String x:Key="TK_InvalidRange" xml:space="preserve">Invalid page range: {0}</sys:String>
+    <sys:String x:Key="TK_Selected" xml:space="preserve">{0} selected</sys:String>
+    <sys:String x:Key="Print_Title" xml:space="preserve">Print</sys:String>
+    <sys:String x:Key="Print_Fit" xml:space="preserve">Fit to page</sys:String>
+    <sys:String x:Key="Print_Printing" xml:space="preserve">Printing {0} page(s)…</sys:String>
+    <sys:String x:Key="Print_Sent" xml:space="preserve">Sent {0} page(s) to the printer.</sys:String>
+    <sys:String x:Key="Err_Unknown" xml:space="preserve">An unexpected error occurred. Please try again.</sys:String>
+    <sys:String x:Key="Err_FileNotFound" xml:space="preserve">The file was not found or could not be opened.</sys:String>
+    <sys:String x:Key="Err_InvalidFormat" xml:space="preserve">This file is not a valid PDF or it is damaged.</sys:String>
+    <sys:String x:Key="Err_UnsupportedSecurity" xml:space="preserve">This PDF uses a security method that is not supported.</sys:String>
+    <sys:String x:Key="Err_PageLoadFailed" xml:space="preserve">Page {0} could not be loaded.</sys:String>
+    <sys:String x:Key="Err_OpenFailed" xml:space="preserve">The PDF could not be opened for editing.</sys:String>
+    <sys:String x:Key="Err_KeepOnePage" xml:space="preserve">A PDF must keep at least one page.</sys:String>
+    <sys:String x:Key="Err_PageNotFound" xml:space="preserve">Page {0} does not exist.</sys:String>
+    <sys:String x:Key="Err_NothingToMerge" xml:space="preserve">There is nothing to merge.</sys:String>
+    <sys:String x:Key="Err_NoImages" xml:space="preserve">There are no images to convert.</sys:String>
+    <sys:String x:Key="Err_InvalidSplitSize" xml:space="preserve">N must be 1 or more.</sys:String>
+    <sys:String x:Key="Err_EmptyPassword" xml:space="preserve">Please enter a password.</sys:String>
+    <sys:String x:Key="Err_ImageUnsupported" xml:space="preserve">The image &quot;{0}&quot; is in a format Windows cannot read.</sys:String>
+    <sys:String x:Key="Err_Internal" xml:space="preserve">Internal error. Please try again.</sys:String>
+    <sys:String x:Key="Err_Access" xml:space="preserve">Access to the file was denied. It may be open in another program or read-only.</sys:String>
+    <sys:String x:Key="Err_Io" xml:space="preserve">The file could not be read or written.</sys:String>
+    <sys:String x:Key="Bm_Title" xml:space="preserve">My bookmarks</sys:String>
+    <sys:String x:Key="Bm_Outline" xml:space="preserve">Document outline</sys:String>
+    <sys:String x:Key="Bm_Add" xml:space="preserve">Bookmark this page (Ctrl+B)</sys:String>
+    <sys:String x:Key="Bm_Default" xml:space="preserve">Page {0}</sys:String>
+    <sys:String x:Key="Bm_Rename" xml:space="preserve">Rename</sys:String>
+    <sys:String x:Key="Bm_Delete" xml:space="preserve">Delete</sys:String>
+    <sys:String x:Key="Bm_Empty" xml:space="preserve">No bookmarks yet. Press + or Ctrl+B to bookmark the current page.</sys:String>
+    <sys:String x:Key="Bm_NamePrompt" xml:space="preserve">Bookmark name</sys:String>
+    <sys:String x:Key="Bm_Added" xml:space="preserve">Bookmark added</sys:String>
+    <sys:String x:Key="Status_Restored" xml:space="preserve">Your Omer PDF annotations were restored and can be edited.</sys:String>
+    <sys:String x:Key="Layout_BookRtl" xml:space="preserve">Right-to-left book (Arabic)</sys:String>
+    <sys:String x:Key="Ann_Font" xml:space="preserve">Font</sys:String>
+    <sys:String x:Key="Print_Printer" xml:space="preserve">Printer</sys:String>
+    <sys:String x:Key="Print_Range" xml:space="preserve">Pages</sys:String>
+    <sys:String x:Key="Print_All" xml:space="preserve">All</sys:String>
+    <sys:String x:Key="Print_Current" xml:space="preserve">Current page</sys:String>
+    <sys:String x:Key="Print_Custom" xml:space="preserve">Custom</sys:String>
+    <sys:String x:Key="Print_Copies" xml:space="preserve">Copies</sys:String>
+    <sys:String x:Key="Print_Orientation" xml:space="preserve">Orientation</sys:String>
+    <sys:String x:Key="Print_Scale" xml:space="preserve">Size</sys:String>
+    <sys:String x:Key="Print_Actual" xml:space="preserve">Actual size (100%)</sys:String>
+    <sys:String x:Key="Print_Go" xml:space="preserve">Print</sys:String>
+    <sys:String x:Key="Print_NoPrinter" xml:space="preserve">No printer is installed.</sys:String>
+    <sys:String x:Key="Print_Ready" xml:space="preserve">{0} page(s) will be printed.</sys:String>
+    <sys:String x:Key="Print_Auto" xml:space="preserve">Automatic (follow each page)</sys:String>
+    <sys:String x:Key="Print_Portrait" xml:space="preserve">Portrait</sys:String>
+    <sys:String x:Key="Print_Landscape" xml:space="preserve">Landscape</sys:String>
+    <sys:String x:Key="Set_Portable" xml:space="preserve">Portable</sys:String>
+    <sys:String x:Key="Set_PortableNote" xml:space="preserve">Portable copy: settings, signatures and bookmarks are kept in {0}. It does not change Windows settings.</sys:String>
+    <sys:String x:Key="Print_BadCopies" xml:space="preserve">Copies must be a number from 1 to 99.</sys:String>
+</ResourceDictionary>

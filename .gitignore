@@ -1,0 +1,31 @@
+# Build outputs
+build/
+bin/
+obj/
+_build/
+dist/
+testout/
+.gradle/
+.kotlin/
+.vs/
+.idea/
+*.iml
+*.user
+*.log
+build_log.txt
+
+# Packages (published via GitHub Releases instead)
+*.apk
+*.aab
+*.exe
+*.msi
+
+# Secrets - never commit
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.pfx
+*.p12
+google-services.json
+.env

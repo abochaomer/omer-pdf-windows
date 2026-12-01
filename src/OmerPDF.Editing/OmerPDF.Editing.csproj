@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Manipulation engine: PDFsharp 6 (MIT). WPF flavour so Windows system fonts work out of the box. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Pinned: 6.2.4 is the last MIT-licensed PDFsharp. 6.5+ is AGPL/commercial and refuses to run without a licence. -->
+    <PackageReference Include="PDFsharp-WPF" Version="[6.2.4]" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\OmerPDF.Core\OmerPDF.Core.csproj" />
+  </ItemGroup>
+</Project>

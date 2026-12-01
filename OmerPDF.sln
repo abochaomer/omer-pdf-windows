@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{9E5FA3DC-8560-4C90-A3D5-0598C103D7F0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OmerPDF.Core", "src\OmerPDF.Core\OmerPDF.Core.csproj", "{517E357A-0CE3-4843-B786-F99FFFE25E2A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OmerPDF.Rendering", "src\OmerPDF.Rendering\OmerPDF.Rendering.csproj", "{70F8BCC7-C8C4-40BF-BF82-2DBAF08C5A15}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OmerPDF.Editing", "src\OmerPDF.Editing\OmerPDF.Editing.csproj", "{B8D4DDDB-70C2-4599-8098-91669E7E9B58}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OmerPDF.App", "src\OmerPDF.App\OmerPDF.App.csproj", "{4E7AFBED-74A1-4A13-B0C3-3AF9E2211347}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{E4E1C99C-7675-4D9C-AE88-7B4620E021D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OmerPDF.Harness", "tests\OmerPDF.Harness\OmerPDF.Harness.csproj", "{8A9375BD-91A6-491F-8B78-65BE8704AD58}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{517E357A-0CE3-4843-B786-F99FFFE25E2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{517E357A-0CE3-4843-B786-F99FFFE25E2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{517E357A-0CE3-4843-B786-F99FFFE25E2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{517E357A-0CE3-4843-B786-F99FFFE25E2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70F8BCC7-C8C4-40BF-BF82-2DBAF08C5A15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70F8BCC7-C8C4-40BF-BF82-2DBAF08C5A15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70F8BCC7-C8C4-40BF-BF82-2DBAF08C5A15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70F8BCC7-C8C4-40BF-BF82-2DBAF08C5A15}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8D4DDDB-70C2-4599-8098-91669E7E9B58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8D4DDDB-70C2-4599-8098-91669E7E9B58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8D4DDDB-70C2-4599-8098-91669E7E9B58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8D4DDDB-70C2-4599-8098-91669E7E9B58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E7AFBED-74A1-4A13-B0C3-3AF9E2211347}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E7AFBED-74A1-4A13-B0C3-3AF9E2211347}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E7AFBED-74A1-4A13-B0C3-3AF9E2211347}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E7AFBED-74A1-4A13-B0C3-3AF9E2211347}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A9375BD-91A6-491F-8B78-65BE8704AD58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A9375BD-91A6-491F-8B78-65BE8704AD58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A9375BD-91A6-491F-8B78-65BE8704AD58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A9375BD-91A6-491F-8B78-65BE8704AD58}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{517E357A-0CE3-4843-B786-F99FFFE25E2A} = {9E5FA3DC-8560-4C90-A3D5-0598C103D7F0}
+		{70F8BCC7-C8C4-40BF-BF82-2DBAF08C5A15} = {9E5FA3DC-8560-4C90-A3D5-0598C103D7F0}
+		{B8D4DDDB-70C2-4599-8098-91669E7E9B58} = {9E5FA3DC-8560-4C90-A3D5-0598C103D7F0}
+		{4E7AFBED-74A1-4A13-B0C3-3AF9E2211347} = {9E5FA3DC-8560-4C90-A3D5-0598C103D7F0}
+		{8A9375BD-91A6-491F-8B78-65BE8704AD58} = {E4E1C99C-7675-4D9C-AE88-7B4620E021D4}
+	EndGlobalSection
+EndGlobal

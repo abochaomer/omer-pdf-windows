@@ -1,0 +1,200 @@
+<UserControl x:Class="OmerPDF.App.Views.DocumentView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:r="clr-namespace:OmerPDF.Rendering;assembly=OmerPDF.Rendering"
+             xmlns:c="clr-namespace:OmerPDF.App.Controls"
+             Background="{DynamicResource WindowBg}" Focusable="True">
+    <UserControl.Resources>
+        <Style x:Key="Sep" TargetType="Border">
+            <Setter Property="Width" Value="1"/>
+            <Setter Property="Height" Value="20"/>
+            <Setter Property="Margin" Value="6,0"/>
+            <Setter Property="Background" Value="{DynamicResource BorderBrush}"/>
+        </Style>
+    </UserControl.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- ===================== main toolbar ===================== -->
+        <Border x:Name="Toolbar" Background="{DynamicResource SurfaceBg}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,0,0,1" Padding="6,4">
+            <DockPanel LastChildFill="False">
+                <StackPanel DockPanel.Dock="Left" Orientation="Horizontal" VerticalAlignment="Center">
+                    <ToggleButton x:Name="SidebarToggle" Style="{StaticResource Toggle.Icon}" Content="&#xE700;" ToolTip="{DynamicResource Tb_Sidebar}" Click="SidebarToggle_Click"/>
+                    <Border Style="{StaticResource Sep}"/>
+                    <Button Style="{StaticResource Btn.Icon}" Content="&#xE8E5;" ToolTip="{DynamicResource Tb_Open}" Click="Open_Click"/>
+                    <Button x:Name="SaveBtn" Style="{StaticResource Btn.Icon}" Content="&#xE74E;" ToolTip="{DynamicResource Tb_Save}" Click="Save_Click"/>
+                    <Button Style="{StaticResource Btn.Icon}" Content="&#xE792;" ToolTip="{DynamicResource Tb_SaveAs}" Click="SaveAs_Click"/>
+                    <Button Style="{StaticResource Btn.Icon}" Content="&#xE749;" ToolTip="{DynamicResource Tb_Print}" Click="Print_Click"/>
+                    <Border Style="{StaticResource Sep}"/>
+                    <Button x:Name="UndoBtn" Style="{StaticResource Btn.Icon}" Content="&#xE7A7;" ToolTip="{DynamicResource Tb_Undo}" Click="Undo_Click" c:RtlMirror.IsEnabled="True"/>
+                    <Button x:Name="RedoBtn" Style="{StaticResource Btn.Icon}" Content="&#xE7A6;" ToolTip="{DynamicResource Tb_Redo}" Click="Redo_Click" c:RtlMirror.IsEnabled="True"/>
+                    <Border Style="{StaticResource Sep}"/>
+                    <Button x:Name="ToolsBtn" Click="Tools_Click" ToolTip="{DynamicResource Tb_Tools}" Padding="8,5">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE90F;" FontFamily="{StaticResource IconFont}" FontSize="14" VerticalAlignment="Center" Margin="0,0,6,0" Foreground="{DynamicResource AccentBrush}"/>
+                            <TextBlock Text="{DynamicResource Tb_Tools}" VerticalAlignment="Center"/>
+                            <TextBlock Text="&#xE70D;" FontFamily="{StaticResource IconFont}" FontSize="9" VerticalAlignment="Center" Margin="6,2,0,0"/>
+                        </StackPanel>
+                    </Button>
+                </StackPanel>
+
+                <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Button x:Name="LayoutBtn" Style="{StaticResource Btn.Icon}" Content="&#xE8A1;" ToolTip="{DynamicResource Tb_Layout}" Click="Layout_Click"/>
+                    <Button x:Name="ModeBtn" Style="{StaticResource Btn.Icon}" Content="&#xE706;" ToolTip="{DynamicResource Tb_ReadingMode}" Click="Mode_Click"/>
+                    <Button Style="{StaticResource Btn.Icon}" Content="&#xE7AD;" ToolTip="{DynamicResource Tb_Rotate}" Click="Rotate_Click"/>
+                    <Border Style="{StaticResource Sep}"/>
+                    <ToggleButton x:Name="SearchToggle" Style="{StaticResource Toggle.Icon}" Content="&#xE721;" ToolTip="{DynamicResource Tb_Search}" Click="SearchToggle_Click"/>
+                    <ToggleButton x:Name="AnnotateToggle" Style="{StaticResource Toggle.Icon}" Content="&#xE70F;" ToolTip="{DynamicResource Tb_Annotate}" Click="AnnotateToggle_Click"/>
+                    <Button Style="{StaticResource Btn.Icon}" Content="&#xE740;" ToolTip="{DynamicResource Tb_FullScreen}" Click="FullScreen_Click"/>
+                    <Button Style="{StaticResource Btn.Icon}" Content="&#xE712;" ToolTip="{DynamicResource Tb_More}" Click="More_Click"/>
+                </StackPanel>
+
+                <!-- centre: page navigation + zoom (always LTR so numbers read naturally) -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="8,0" FlowDirection="LeftToRight">
+                    <Button Style="{StaticResource Btn.Icon}" Content="&#xE70E;" ToolTip="{DynamicResource Tb_PrevPage}" Click="PrevPage_Click"/>
+                    <TextBox x:Name="PageBox" Width="48" HorizontalContentAlignment="Center" Padding="2,3" KeyDown="PageBox_KeyDown" GotKeyboardFocus="PageBox_GotFocus"/>
+                    <TextBlock x:Name="PageCountText" VerticalAlignment="Center" Margin="6,0" Style="{StaticResource Text.Dim}"/>
+                    <Button Style="{StaticResource Btn.Icon}" Content="&#xE70D;" ToolTip="{DynamicResource Tb_NextPage}" Click="NextPage_Click"/>
+                    <Border Style="{StaticResource Sep}"/>
+                    <Button Style="{StaticResource Btn.Icon}" Content="&#xE71F;" ToolTip="{DynamicResource Tb_ZoomOut}" Click="ZoomOut_Click"/>
+                    <Button x:Name="ZoomBtn" MinWidth="58" Click="ZoomMenu_Click" Padding="6,5"/>
+                    <Button Style="{StaticResource Btn.Icon}" Content="&#xE8A3;" ToolTip="{DynamicResource Tb_ZoomIn}" Click="ZoomIn_Click"/>
+                    <ToggleButton x:Name="FitWidthBtn" Style="{StaticResource Toggle.Icon}" Content="&#xE9A6;" ToolTip="{DynamicResource Tb_FitWidth}" Click="FitWidth_Click"/>
+                    <ToggleButton x:Name="FitPageBtn" Style="{StaticResource Toggle.Icon}" Content="&#xE9A8;" ToolTip="{DynamicResource Tb_FitPage}" Click="FitPage_Click"/>
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+        <!-- ===================== annotation toolbar (Phase 4) ===================== -->
+        <Border x:Name="AnnotationBar" Grid.Row="1" Visibility="Collapsed" Background="{DynamicResource Surface2Bg}"
+                BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,0,0,1" Padding="6,3"/>
+
+        <!-- ===================== body: sidebar + viewer ===================== -->
+        <Grid Grid.Row="2" x:Name="Body">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition x:Name="SidebarColumn" Width="220" MinWidth="0"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Border x:Name="Sidebar" Background="{DynamicResource SurfaceBg}">
+                <DockPanel>
+                    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="6">
+                        <RadioButton x:Name="TabThumbs" Style="{StaticResource Seg}" IsChecked="True" Checked="SidebarTab_Checked" Padding="9,5" ToolTip="{DynamicResource Side_Thumbs}">
+                            <TextBlock Text="&#xE8A9;" FontFamily="{StaticResource IconFont}"/>
+                        </RadioButton>
+                        <RadioButton x:Name="TabOutline" Style="{StaticResource Seg}" Checked="SidebarTab_Checked" Padding="9,5" ToolTip="{DynamicResource Side_Outline}">
+                            <TextBlock Text="&#xE8A4;" FontFamily="{StaticResource IconFont}"/>
+                        </RadioButton>
+                        <RadioButton x:Name="TabAnnots" Style="{StaticResource Seg}" Checked="SidebarTab_Checked" Padding="9,5" ToolTip="{DynamicResource Side_Annots}">
+                            <TextBlock Text="&#xE90A;" FontFamily="{StaticResource IconFont}"/>
+                        </RadioButton>
+                        <TextBlock x:Name="SidebarTitle" VerticalAlignment="Center" Margin="6,0,0,0" FontWeight="SemiBold"/>
+                    </StackPanel>
+                    <Grid>
+                        <ListBox x:Name="ThumbList" SelectionMode="Extended" AllowDrop="True"
+                                 VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling" VirtualizingPanel.ScrollUnit="Pixel"
+                                 ScrollViewer.HorizontalScrollBarVisibility="Disabled" FlowDirection="LeftToRight"
+                                 SelectionChanged="ThumbList_SelectionChanged" PreviewMouseLeftButtonDown="Thumb_PreviewMouseDown"
+                                 PreviewMouseMove="Thumb_PreviewMouseMove" Drop="Thumb_Drop" DragOver="Thumb_DragOver" KeyDown="ThumbList_KeyDown">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel HorizontalAlignment="Center" Margin="0,2">
+                                        <Border Background="White" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1"
+                                                Width="{Binding DisplayWidth}" Height="{Binding DisplayHeight}" HorizontalAlignment="Center">
+                                            <Image Source="{Binding Image}" Stretch="Uniform"/>
+                                        </Border>
+                                        <TextBlock Text="{Binding Label}" HorizontalAlignment="Center" Margin="0,4,0,0" Style="{StaticResource Text.Dim}" FontSize="11.5"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                        <Grid x:Name="OutlinePanel" Visibility="Collapsed">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto" MaxHeight="260"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="*"/>
+                            </Grid.RowDefinitions>
+                            <!-- the user's own bookmarks (bookmarks.json) -->
+                            <DockPanel Margin="10,2,6,2">
+                                <Button DockPanel.Dock="Right" Style="{StaticResource Btn.Icon}" Content="&#xE710;" Width="28" Height="26" FontSize="12"
+                                        ToolTip="{DynamicResource Bm_Add}" Click="AddBookmark_Click"/>
+                                <TextBlock Text="{DynamicResource Bm_Title}" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                            </DockPanel>
+                            <Grid Grid.Row="1">
+                                <ListBox x:Name="BookmarkList" SelectionChanged="BookmarkList_SelectionChanged" MouseDoubleClick="BookmarkList_DoubleClick"
+                                         PreviewMouseRightButtonUp="BookmarkList_RightClick" KeyDown="BookmarkList_KeyDown"/>
+                                <TextBlock x:Name="NoBookmarksText" Text="{DynamicResource Bm_Empty}" Margin="12,2,12,8" TextWrapping="Wrap" FontSize="12" Style="{StaticResource Text.Dim}"/>
+                            </Grid>
+                            <Border Grid.Row="2" Margin="10,6,10,0" BorderThickness="0,1,0,0" BorderBrush="{DynamicResource BorderBrush}" Padding="0,8,0,4">
+                                <TextBlock Text="{DynamicResource Bm_Outline}" FontWeight="SemiBold"/>
+                            </Border>
+                            <Grid Grid.Row="3">
+                                <TreeView x:Name="OutlineTree" Background="Transparent" BorderThickness="0" SelectedItemChanged="OutlineTree_SelectedItemChanged">
+                                    <TreeView.ItemTemplate>
+                                        <HierarchicalDataTemplate DataType="{x:Type r:OutlineItem}" ItemsSource="{Binding Children}">
+                                            <TextBlock Text="{Binding Title}" Padding="2,3" TextTrimming="CharacterEllipsis" Foreground="{DynamicResource TextBrush}"/>
+                                        </HierarchicalDataTemplate>
+                                    </TreeView.ItemTemplate>
+                                </TreeView>
+                                <TextBlock x:Name="NoOutlineText" Text="{DynamicResource Side_NoOutline}" Margin="12,4" TextWrapping="Wrap" FontSize="12" Style="{StaticResource Text.Dim}"/>
+                            </Grid>
+                        </Grid>
+                        <ListBox x:Name="AnnotList" Visibility="Collapsed" SelectionChanged="AnnotList_SelectionChanged"/>
+                        <TextBlock x:Name="NoAnnotsText" Text="{DynamicResource Side_NoAnnots}" Visibility="Collapsed" Margin="14" TextWrapping="Wrap" Style="{StaticResource Text.Dim}"/>
+                    </Grid>
+                </DockPanel>
+            </Border>
+            <GridSplitter x:Name="SidebarSplitter" Grid.Column="1" Width="4" HorizontalAlignment="Stretch" Background="{DynamicResource BorderBrush}" ResizeBehavior="PreviousAndNext" DragCompleted="Splitter_DragCompleted"/>
+
+            <!-- viewer area -->
+            <Grid Grid.Column="2" x:Name="ViewerArea" Background="{DynamicResource ViewerBg}">
+                <c:PdfViewer x:Name="Viewer"/>
+
+                <!-- search bar (floating) -->
+                <Border x:Name="SearchBar" Visibility="Collapsed" VerticalAlignment="Top" HorizontalAlignment="Right" Margin="0,10,22,0"
+                        Background="{DynamicResource Surface2Bg}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="1" CornerRadius="8" Padding="6">
+                    <Border.Effect><DropShadowEffect BlurRadius="14" ShadowDepth="2" Opacity="0.3"/></Border.Effect>
+                    <StackPanel Orientation="Horizontal">
+                        <Grid Width="230">
+                            <TextBox x:Name="SearchBox" TextChanged="SearchBox_TextChanged" KeyDown="SearchBox_KeyDown"/>
+                            <TextBlock x:Name="SearchHint" Text="{DynamicResource Search_Placeholder}" IsHitTestVisible="False" Margin="10,0" VerticalAlignment="Center" Style="{StaticResource Text.Dim}"/>
+                        </Grid>
+                        <TextBlock x:Name="SearchCount" MinWidth="64" TextAlignment="Center" VerticalAlignment="Center" Margin="6,0" Style="{StaticResource Text.Dim}" FlowDirection="LeftToRight"/>
+                        <ToggleButton x:Name="MatchCaseToggle" Content="Aa" Width="32" Height="30" Padding="0" ToolTip="{DynamicResource Search_MatchCase}" Click="MatchCase_Click"/>
+                        <Button Style="{StaticResource Btn.Icon}" Content="&#xE70E;" Click="SearchPrev_Click"/>
+                        <Button Style="{StaticResource Btn.Icon}" Content="&#xE70D;" Click="SearchNext_Click"/>
+                        <Button Style="{StaticResource Btn.Icon}" Content="&#xE711;" FontSize="11" Click="SearchClose_Click"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- full-screen floating controls (auto-hide) -->
+                <Border x:Name="FsControls" Visibility="Collapsed" VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0,0,0,24"
+                        Background="#CC1F2227" CornerRadius="10" Padding="6" FlowDirection="LeftToRight">
+                    <StackPanel Orientation="Horizontal">
+                        <Button Style="{StaticResource Btn.Icon}" Content="&#xE70E;" Foreground="White" Click="PrevPage_Click"/>
+                        <TextBlock x:Name="FsPageText" Foreground="White" VerticalAlignment="Center" Margin="10,0" MinWidth="60" TextAlignment="Center"/>
+                        <Button Style="{StaticResource Btn.Icon}" Content="&#xE70D;" Foreground="White" Click="NextPage_Click"/>
+                        <Button Style="{StaticResource Btn.Icon}" Content="&#xE71F;" Foreground="White" Click="ZoomOut_Click"/>
+                        <Button Style="{StaticResource Btn.Icon}" Content="&#xE8A3;" Foreground="White" Click="ZoomIn_Click"/>
+                        <Button Style="{StaticResource Btn.Icon}" Content="&#xE73F;" Foreground="White" Click="FullScreen_Click" ToolTip="{DynamicResource Fs_Exit}"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Grid>
+
+        <!-- ===================== status bar ===================== -->
+        <Border x:Name="StatusBar" Grid.Row="3" Background="{DynamicResource SurfaceBg}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,1,0,0" Padding="12,3">
+            <DockPanel>
+                <TextBlock x:Name="StatusRight" DockPanel.Dock="Right" Style="{StaticResource Text.Dim}" FontSize="11.5" FlowDirection="LeftToRight" TextTrimming="CharacterEllipsis" MaxWidth="600"/>
+                <StackPanel x:Name="StatusLeft" Orientation="Horizontal"/>
+            </DockPanel>
+        </Border>
+    </Grid>
+</UserControl>

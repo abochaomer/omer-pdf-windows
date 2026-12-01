@@ -1,0 +1,314 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <!-- Arabic UI strings. Generated from one table so both languages always have the same keys. -->
+    <sys:String x:Key="AppName" xml:space="preserve">عمر PDF</sys:String>
+    <sys:String x:Key="Tab_Home" xml:space="preserve">الرئيسية</sys:String>
+    <sys:String x:Key="Tab_NewTab" xml:space="preserve">تبويب جديد</sys:String>
+    <sys:String x:Key="Tab_Close" xml:space="preserve">إغلاق التبويب</sys:String>
+    <sys:String x:Key="Tab_CloseOthers" xml:space="preserve">إغلاق التبويبات الأخرى</sys:String>
+    <sys:String x:Key="Home_Welcome" xml:space="preserve">مرحباً بعودتك</sys:String>
+    <sys:String x:Key="Home_Subtitle" xml:space="preserve">قارئ وأدوات PDF سريعة وبدون إنترنت</sys:String>
+    <sys:String x:Key="Home_OpenFile" xml:space="preserve">فتح ملف PDF</sys:String>
+    <sys:String x:Key="Home_Recent" xml:space="preserve">الملفات الأخيرة</sys:String>
+    <sys:String x:Key="Home_Pinned" xml:space="preserve">المثبتة</sys:String>
+    <sys:String x:Key="Home_NoRecent" xml:space="preserve">لا توجد ملفات حديثة بعد. افتح ملف PDF أو اسحبه إلى هنا.</sys:String>
+    <sys:String x:Key="Home_DropHere" xml:space="preserve">اسحب ملفات PDF وأفلتها هنا لفتحها</sys:String>
+    <sys:String x:Key="Home_Tools" xml:space="preserve">أدوات PDF</sys:String>
+    <sys:String x:Key="Home_Pin" xml:space="preserve">تثبيت</sys:String>
+    <sys:String x:Key="Home_Unpin" xml:space="preserve">إلغاء التثبيت</sys:String>
+    <sys:String x:Key="Home_Remove" xml:space="preserve">إزالة من القائمة</sys:String>
+    <sys:String x:Key="Home_ShowInFolder" xml:space="preserve">إظهار في المجلد</sys:String>
+    <sys:String x:Key="Home_LastRead" xml:space="preserve">صفحة {0} من {1}</sys:String>
+    <sys:String x:Key="Home_Missing" xml:space="preserve">الملف غير موجود</sys:String>
+    <sys:String x:Key="Home_Search" xml:space="preserve">تصفية الملفات الأخيرة…</sys:String>
+    <sys:String x:Key="Tool_Merge" xml:space="preserve">دمج ملفات PDF</sys:String>
+    <sys:String x:Key="Tool_Merge_Desc" xml:space="preserve">اجمع عدة ملفات في ملف واحد</sys:String>
+    <sys:String x:Key="Tool_Split" xml:space="preserve">تقسيم / استخراج</sys:String>
+    <sys:String x:Key="Tool_Split_Desc" xml:space="preserve">قسّم حسب النطاقات أو كل N صفحات</sys:String>
+    <sys:String x:Key="Tool_ImagesToPdf" xml:space="preserve">صور إلى PDF</sys:String>
+    <sys:String x:Key="Tool_ImagesToPdf_Desc" xml:space="preserve">حوّل صور JPG وPNG وWebP إلى PDF واحد</sys:String>
+    <sys:String x:Key="Tool_PdfToImages" xml:space="preserve">PDF إلى صور</sys:String>
+    <sys:String x:Key="Tool_PdfToImages_Desc" xml:space="preserve">صدّر الصفحات كصور PNG أو JPG</sys:String>
+    <sys:String x:Key="Tool_Compress" xml:space="preserve">ضغط PDF</sys:String>
+    <sys:String x:Key="Tool_Compress_Desc" xml:space="preserve">قلّل حجم الملف</sys:String>
+    <sys:String x:Key="Tool_Organize" xml:space="preserve">تنظيم الصفحات</sys:String>
+    <sys:String x:Key="Tool_Organize_Desc" xml:space="preserve">إعادة ترتيب وتدوير وتكرار وحذف</sys:String>
+    <sys:String x:Key="Tool_Security" xml:space="preserve">كلمة المرور</sys:String>
+    <sys:String x:Key="Tool_Security_Desc" xml:space="preserve">احمِ ملف PDF أو افتح قفله</sys:String>
+    <sys:String x:Key="Tb_Open" xml:space="preserve">فتح (Ctrl+O)</sys:String>
+    <sys:String x:Key="Tb_Save" xml:space="preserve">حفظ (Ctrl+S)</sys:String>
+    <sys:String x:Key="Tb_SaveAs" xml:space="preserve">حفظ باسم… (Ctrl+Shift+S)</sys:String>
+    <sys:String x:Key="Tb_Print" xml:space="preserve">طباعة (Ctrl+P)</sys:String>
+    <sys:String x:Key="Tb_Undo" xml:space="preserve">تراجع (Ctrl+Z)</sys:String>
+    <sys:String x:Key="Tb_Redo" xml:space="preserve">إعادة (Ctrl+Y)</sys:String>
+    <sys:String x:Key="Tb_ZoomIn" xml:space="preserve">تكبير (Ctrl +)</sys:String>
+    <sys:String x:Key="Tb_ZoomOut" xml:space="preserve">تصغير (Ctrl -)</sys:String>
+    <sys:String x:Key="Tb_FitWidth" xml:space="preserve">ملاءمة العرض</sys:String>
+    <sys:String x:Key="Tb_FitPage" xml:space="preserve">ملاءمة الصفحة</sys:String>
+    <sys:String x:Key="Tb_PrevPage" xml:space="preserve">الصفحة السابقة</sys:String>
+    <sys:String x:Key="Tb_NextPage" xml:space="preserve">الصفحة التالية</sys:String>
+    <sys:String x:Key="Tb_Of" xml:space="preserve">من {0}</sys:String>
+    <sys:String x:Key="Tb_ReadingMode" xml:space="preserve">وضع القراءة</sys:String>
+    <sys:String x:Key="Mode_Normal" xml:space="preserve">عادي</sys:String>
+    <sys:String x:Key="Mode_Dark" xml:space="preserve">داكن ذكي</sys:String>
+    <sys:String x:Key="Mode_Sepia" xml:space="preserve">بني دافئ (راحة العين)</sys:String>
+    <sys:String x:Key="Tb_Rotate" xml:space="preserve">تدوير العرض</sys:String>
+    <sys:String x:Key="Tb_Search" xml:space="preserve">بحث (Ctrl+F)</sys:String>
+    <sys:String x:Key="Tb_Annotate" xml:space="preserve">تعليقات وتوقيع</sys:String>
+    <sys:String x:Key="Tb_Sidebar" xml:space="preserve">الشريط الجانبي</sys:String>
+    <sys:String x:Key="Tb_Layout" xml:space="preserve">تخطيط الصفحات</sys:String>
+    <sys:String x:Key="Layout_Continuous" xml:space="preserve">تمرير متصل</sys:String>
+    <sys:String x:Key="Layout_Single" xml:space="preserve">صفحة واحدة</sys:String>
+    <sys:String x:Key="Layout_Spread" xml:space="preserve">صفحتان متقابلتان (كتاب)</sys:String>
+    <sys:String x:Key="Tb_FullScreen" xml:space="preserve">ملء الشاشة (F11)</sys:String>
+    <sys:String x:Key="Tb_More" xml:space="preserve">المزيد</sys:String>
+    <sys:String x:Key="Tb_Settings" xml:space="preserve">الإعدادات</sys:String>
+    <sys:String x:Key="Tb_Tools" xml:space="preserve">أدوات PDF</sys:String>
+    <sys:String x:Key="Tb_Language" xml:space="preserve">English</sys:String>
+    <sys:String x:Key="Tb_LanguageTip" xml:space="preserve">التبديل إلى الإنجليزية</sys:String>
+    <sys:String x:Key="Tb_Theme" xml:space="preserve">تبديل الوضع الفاتح / الداكن</sys:String>
+    <sys:String x:Key="Tb_Properties" xml:space="preserve">معلومات المستند</sys:String>
+    <sys:String x:Key="Side_Thumbs" xml:space="preserve">الصفحات</sys:String>
+    <sys:String x:Key="Side_Outline" xml:space="preserve">الفهرس</sys:String>
+    <sys:String x:Key="Side_Annots" xml:space="preserve">التعليقات</sys:String>
+    <sys:String x:Key="Side_NoOutline" xml:space="preserve">لا يحتوي هذا المستند على فهرس.</sys:String>
+    <sys:String x:Key="Side_NoAnnots" xml:space="preserve">لا توجد تعليقات بعد.</sys:String>
+    <sys:String x:Key="Thumb_RotateCW" xml:space="preserve">تدوير لليمين 90°</sys:String>
+    <sys:String x:Key="Thumb_RotateCCW" xml:space="preserve">تدوير لليسار 90°</sys:String>
+    <sys:String x:Key="Thumb_Delete" xml:space="preserve">حذف الصفحة</sys:String>
+    <sys:String x:Key="Thumb_Duplicate" xml:space="preserve">تكرار الصفحة</sys:String>
+    <sys:String x:Key="Thumb_Extract" xml:space="preserve">استخراج الصفحة إلى ملف جديد…</sys:String>
+    <sys:String x:Key="Search_Placeholder" xml:space="preserve">بحث في المستند</sys:String>
+    <sys:String x:Key="Search_MatchCase" xml:space="preserve">مطابقة حالة الأحرف</sys:String>
+    <sys:String x:Key="Search_NoResults" xml:space="preserve">لا توجد نتائج</sys:String>
+    <sys:String x:Key="Search_Count" xml:space="preserve">{0} / {1}</sys:String>
+    <sys:String x:Key="Search_Searching" xml:space="preserve">جارٍ البحث…</sys:String>
+    <sys:String x:Key="Ctx_Copy" xml:space="preserve">نسخ</sys:String>
+    <sys:String x:Key="Ctx_SearchWeb" xml:space="preserve">بحث في الويب</sys:String>
+    <sys:String x:Key="Ctx_Highlight" xml:space="preserve">تظليل</sys:String>
+    <sys:String x:Key="Ctx_Underline" xml:space="preserve">تسطير</sys:String>
+    <sys:String x:Key="Ctx_Strike" xml:space="preserve">يتوسطه خط</sys:String>
+    <sys:String x:Key="Ctx_SelectAll" xml:space="preserve">تحديد كل الصفحة</sys:String>
+    <sys:String x:Key="Ctx_AddNote" xml:space="preserve">إضافة ملاحظة هنا</sys:String>
+    <sys:String x:Key="Ann_Select" xml:space="preserve">تحديد</sys:String>
+    <sys:String x:Key="Ann_Highlight" xml:space="preserve">تظليل</sys:String>
+    <sys:String x:Key="Ann_Underline" xml:space="preserve">تسطير</sys:String>
+    <sys:String x:Key="Ann_Strike" xml:space="preserve">يتوسطه خط</sys:String>
+    <sys:String x:Key="Ann_Note" xml:space="preserve">ملاحظة لاصقة</sys:String>
+    <sys:String x:Key="Ann_Pen" xml:space="preserve">قلم</sys:String>
+    <sys:String x:Key="Ann_Eraser" xml:space="preserve">ممحاة</sys:String>
+    <sys:String x:Key="Ann_Text" xml:space="preserve">مربع نص</sys:String>
+    <sys:String x:Key="Ann_Rect" xml:space="preserve">مستطيل</sys:String>
+    <sys:String x:Key="Ann_Ellipse" xml:space="preserve">دائرة</sys:String>
+    <sys:String x:Key="Ann_Arrow" xml:space="preserve">سهم</sys:String>
+    <sys:String x:Key="Ann_Line" xml:space="preserve">خط</sys:String>
+    <sys:String x:Key="Ann_Signature" xml:space="preserve">توقيع / ختم</sys:String>
+    <sys:String x:Key="Ann_Color" xml:space="preserve">اللون</sys:String>
+    <sys:String x:Key="Ann_Thickness" xml:space="preserve">السُمك</sys:String>
+    <sys:String x:Key="Ann_FontSize" xml:space="preserve">حجم الخط</sys:String>
+    <sys:String x:Key="Ann_Delete" xml:space="preserve">حذف</sys:String>
+    <sys:String x:Key="Ann_NotePlaceholder" xml:space="preserve">اكتب ملاحظة…</sys:String>
+    <sys:String x:Key="Ann_TextPlaceholder" xml:space="preserve">اكتب هنا</sys:String>
+    <sys:String x:Key="Ann_Hint_Highlight" xml:space="preserve">اسحب فوق النص لتظليله</sys:String>
+    <sys:String x:Key="Ann_Hint_Note" xml:space="preserve">انقر في أي مكان لإضافة ملاحظة</sys:String>
+    <sys:String x:Key="Ann_Hint_Pen" xml:space="preserve">ارسم بحرية على الصفحة</sys:String>
+    <sys:String x:Key="Ann_Hint_Eraser" xml:space="preserve">انقر على رسم أو شكل لمسحه</sys:String>
+    <sys:String x:Key="Ann_Hint_Text" xml:space="preserve">انقر حيث تريد إضافة النص</sys:String>
+    <sys:String x:Key="Ann_Hint_Shape" xml:space="preserve">اسحب لرسم الشكل</sys:String>
+    <sys:String x:Key="Ann_Hint_Select" xml:space="preserve">انقر على تعليق لتحديده أو تحريكه أو تغيير حجمه</sys:String>
+    <sys:String x:Key="Ann_Hint_Sign" xml:space="preserve">انقر على الصفحة لوضع التوقيع</sys:String>
+    <sys:String x:Key="Ann_Kind_Highlight" xml:space="preserve">تظليل</sys:String>
+    <sys:String x:Key="Ann_Kind_Underline" xml:space="preserve">تسطير</sys:String>
+    <sys:String x:Key="Ann_Kind_Strike" xml:space="preserve">شطب</sys:String>
+    <sys:String x:Key="Ann_Kind_Note" xml:space="preserve">ملاحظة</sys:String>
+    <sys:String x:Key="Ann_Kind_Ink" xml:space="preserve">رسم</sys:String>
+    <sys:String x:Key="Ann_Kind_Text" xml:space="preserve">نص</sys:String>
+    <sys:String x:Key="Ann_Kind_Rect" xml:space="preserve">مستطيل</sys:String>
+    <sys:String x:Key="Ann_Kind_Ellipse" xml:space="preserve">دائرة</sys:String>
+    <sys:String x:Key="Ann_Kind_Arrow" xml:space="preserve">سهم</sys:String>
+    <sys:String x:Key="Ann_Kind_Line" xml:space="preserve">خط</sys:String>
+    <sys:String x:Key="Ann_Kind_Image" xml:space="preserve">توقيع / ختم</sys:String>
+    <sys:String x:Key="Ann_Page" xml:space="preserve">صفحة {0}</sys:String>
+    <sys:String x:Key="Sig_Title" xml:space="preserve">التواقيع والأختام</sys:String>
+    <sys:String x:Key="Sig_Draw" xml:space="preserve">ارسم توقيعاً جديداً</sys:String>
+    <sys:String x:Key="Sig_Import" xml:space="preserve">استيراد صورة PNG…</sys:String>
+    <sys:String x:Key="Sig_Clear" xml:space="preserve">مسح</sys:String>
+    <sys:String x:Key="Sig_Save" xml:space="preserve">حفظ التوقيع</sys:String>
+    <sys:String x:Key="Sig_Saved" xml:space="preserve">التواقيع المحفوظة (انقر للاستخدام)</sys:String>
+    <sys:String x:Key="Sig_Empty" xml:space="preserve">لا توجد تواقيع محفوظة بعد.</sys:String>
+    <sys:String x:Key="Sig_Delete" xml:space="preserve">حذف</sys:String>
+    <sys:String x:Key="Sig_Hint" xml:space="preserve">وقّع هنا بالفأرة أو القلم أو الإصبع</sys:String>
+    <sys:String x:Key="Sig_Ink" xml:space="preserve">الحبر</sys:String>
+    <sys:String x:Key="Dlg_OK" xml:space="preserve">موافق</sys:String>
+    <sys:String x:Key="Dlg_Cancel" xml:space="preserve">إلغاء</sys:String>
+    <sys:String x:Key="Dlg_Close" xml:space="preserve">إغلاق</sys:String>
+    <sys:String x:Key="Dlg_Yes" xml:space="preserve">نعم</sys:String>
+    <sys:String x:Key="Dlg_No" xml:space="preserve">لا</sys:String>
+    <sys:String x:Key="Dlg_Save" xml:space="preserve">حفظ</sys:String>
+    <sys:String x:Key="Dlg_DontSave" xml:space="preserve">عدم الحفظ</sys:String>
+    <sys:String x:Key="Dlg_UnsavedTitle" xml:space="preserve">تغييرات غير محفوظة</sys:String>
+    <sys:String x:Key="Dlg_UnsavedMsg" xml:space="preserve">هل تريد حفظ التغييرات على &quot;{0}&quot;؟</sys:String>
+    <sys:String x:Key="Dlg_Error" xml:space="preserve">خطأ</sys:String>
+    <sys:String x:Key="Dlg_OpenFailed" xml:space="preserve">تعذّر فتح &quot;{0}&quot;.&#10;{1}</sys:String>
+    <sys:String x:Key="Dlg_SaveFailed" xml:space="preserve">تعذّر حفظ الملف.&#10;{0}</sys:String>
+    <sys:String x:Key="Dlg_PdfFilter" xml:space="preserve">ملفات PDF (*.pdf)|*.pdf</sys:String>
+    <sys:String x:Key="Dlg_ImageFilter" xml:space="preserve">الصور (*.jpg;*.jpeg;*.png;*.webp;*.bmp;*.tif;*.tiff)|*.jpg;*.jpeg;*.png;*.webp;*.bmp;*.tif;*.tiff</sys:String>
+    <sys:String x:Key="Pwd_Title" xml:space="preserve">كلمة المرور مطلوبة</sys:String>
+    <sys:String x:Key="Pwd_Prompt" xml:space="preserve">الملف &quot;{0}&quot; محمي. أدخل كلمة المرور لفتحه.</sys:String>
+    <sys:String x:Key="Pwd_Wrong" xml:space="preserve">كلمة المرور غير صحيحة. حاول مرة أخرى.</sys:String>
+    <sys:String x:Key="Pwd_Open" xml:space="preserve">فتح</sys:String>
+    <sys:String x:Key="Status_Saved" xml:space="preserve">تم الحفظ</sys:String>
+    <sys:String x:Key="Status_Copied" xml:space="preserve">تم النسخ</sys:String>
+    <sys:String x:Key="Status_Ready" xml:space="preserve">جاهز</sys:String>
+    <sys:String x:Key="Status_Pages" xml:space="preserve">{0} صفحة</sys:String>
+    <sys:String x:Key="Status_Modified" xml:space="preserve">معدّل</sys:String>
+    <sys:String x:Key="Status_Encrypted" xml:space="preserve">محمي بكلمة مرور</sys:String>
+    <sys:String x:Key="Set_Title" xml:space="preserve">الإعدادات</sys:String>
+    <sys:String x:Key="Set_General" xml:space="preserve">عام</sys:String>
+    <sys:String x:Key="Set_Language" xml:space="preserve">اللغة</sys:String>
+    <sys:String x:Key="Set_Theme" xml:space="preserve">المظهر</sys:String>
+    <sys:String x:Key="Theme_Dark" xml:space="preserve">داكن</sys:String>
+    <sys:String x:Key="Theme_Light" xml:space="preserve">فاتح</sys:String>
+    <sys:String x:Key="Set_Reading" xml:space="preserve">القراءة</sys:String>
+    <sys:String x:Key="Set_DefaultMode" xml:space="preserve">وضع القراءة الافتراضي</sys:String>
+    <sys:String x:Key="Set_DefaultZoom" xml:space="preserve">التكبير الافتراضي</sys:String>
+    <sys:String x:Key="Set_DefaultLayout" xml:space="preserve">تخطيط الصفحات الافتراضي</sys:String>
+    <sys:String x:Key="Set_Remember" xml:space="preserve">تذكّر آخر صفحة والتكبير والموضع لكل ملف</sys:String>
+    <sys:String x:Key="Set_ClearRecent" xml:space="preserve">مسح الملفات الأخيرة</sys:String>
+    <sys:String x:Key="Set_ClearedRecent" xml:space="preserve">تم مسح الملفات الأخيرة.</sys:String>
+    <sys:String x:Key="Set_System" xml:space="preserve">النظام</sys:String>
+    <sys:String x:Key="Set_DefaultViewer" xml:space="preserve">تعيين كعارض PDF الافتراضي</sys:String>
+    <sys:String x:Key="Set_DefaultViewerDone" xml:space="preserve">تم تسجيل عمر PDF لملفات ‎.pdf. سيطلب منك ويندوز الآن تأكيد التطبيق الافتراضي — اختر عمر PDF.</sys:String>
+    <sys:String x:Key="Set_About" xml:space="preserve">حول</sys:String>
+    <sys:String x:Key="Set_Version" xml:space="preserve">الإصدار {0}</sys:String>
+    <sys:String x:Key="Lang_Arabic" xml:space="preserve">العربية</sys:String>
+    <sys:String x:Key="Lang_English" xml:space="preserve">English</sys:String>
+    <sys:String x:Key="Zoom_FitWidth" xml:space="preserve">ملاءمة العرض</sys:String>
+    <sys:String x:Key="Zoom_FitPage" xml:space="preserve">ملاءمة الصفحة</sys:String>
+    <sys:String x:Key="Zoom_100" xml:space="preserve">100%</sys:String>
+    <sys:String x:Key="Fs_Exit" xml:space="preserve">الخروج من ملء الشاشة (Esc)</sys:String>
+    <sys:String x:Key="Info_Title" xml:space="preserve">معلومات المستند</sys:String>
+    <sys:String x:Key="Info_File" xml:space="preserve">الملف</sys:String>
+    <sys:String x:Key="Info_Size" xml:space="preserve">الحجم</sys:String>
+    <sys:String x:Key="Info_Pages" xml:space="preserve">الصفحات</sys:String>
+    <sys:String x:Key="Info_PageSize" xml:space="preserve">مقاس الصفحة</sys:String>
+    <sys:String x:Key="Info_Encrypted" xml:space="preserve">مشفّر</sys:String>
+    <sys:String x:Key="TK_AddFiles" xml:space="preserve">إضافة ملفات…</sys:String>
+    <sys:String x:Key="TK_AddImages" xml:space="preserve">إضافة صور…</sys:String>
+    <sys:String x:Key="TK_Remove" xml:space="preserve">إزالة</sys:String>
+    <sys:String x:Key="TK_Clear" xml:space="preserve">مسح الكل</sys:String>
+    <sys:String x:Key="TK_MoveUp" xml:space="preserve">تحريك لأعلى</sys:String>
+    <sys:String x:Key="TK_MoveDown" xml:space="preserve">تحريك لأسفل</sys:String>
+    <sys:String x:Key="TK_Pages" xml:space="preserve">الصفحات</sys:String>
+    <sys:String x:Key="TK_PagesHint" xml:space="preserve">كل الصفحات، أو مثلاً 1-3, 5, 8-10</sys:String>
+    <sys:String x:Key="TK_AllPages" xml:space="preserve">الكل</sys:String>
+    <sys:String x:Key="TK_DropFiles" xml:space="preserve">اسحب الملفات وأفلتها هنا، ثم اسحب الصفوف لإعادة الترتيب</sys:String>
+    <sys:String x:Key="TK_Run" xml:space="preserve">تنفيذ</sys:String>
+    <sys:String x:Key="TK_Merge" xml:space="preserve">دمج</sys:String>
+    <sys:String x:Key="TK_Split" xml:space="preserve">تقسيم</sys:String>
+    <sys:String x:Key="TK_Convert" xml:space="preserve">تحويل</sys:String>
+    <sys:String x:Key="TK_Export" xml:space="preserve">تصدير</sys:String>
+    <sys:String x:Key="TK_Compress" xml:space="preserve">ضغط</sys:String>
+    <sys:String x:Key="TK_Apply" xml:space="preserve">تطبيق</sys:String>
+    <sys:String x:Key="TK_Working" xml:space="preserve">جارٍ العمل…</sys:String>
+    <sys:String x:Key="TK_Done" xml:space="preserve">تم. الحفظ في:&#10;{0}</sys:String>
+    <sys:String x:Key="TK_DoneMany" xml:space="preserve">تم. حُفظ {0} ملفات في:&#10;{1}</sys:String>
+    <sys:String x:Key="TK_OpenResult" xml:space="preserve">فتح الناتج</sys:String>
+    <sys:String x:Key="TK_ShowFolder" xml:space="preserve">إظهار في المجلد</sys:String>
+    <sys:String x:Key="TK_NeedFiles" xml:space="preserve">أضف {0} ملف على الأقل أولاً.</sys:String>
+    <sys:String x:Key="TK_PageCount" xml:space="preserve">{0} صفحة</sys:String>
+    <sys:String x:Key="TK_SourceFile" xml:space="preserve">ملف PDF المصدر</sys:String>
+    <sys:String x:Key="TK_Browse" xml:space="preserve">استعراض…</sys:String>
+    <sys:String x:Key="TK_SplitByRanges" xml:space="preserve">حسب نطاقات الصفحات (كل نطاق ← ملف)</sys:String>
+    <sys:String x:Key="TK_SplitEvery" xml:space="preserve">كل N صفحات</sys:String>
+    <sys:String x:Key="TK_SplitExtract" xml:space="preserve">استخراج الصفحات المحددة في ملف واحد</sys:String>
+    <sys:String x:Key="TK_SplitEachPage" xml:space="preserve">كل صفحة في ملف منفصل</sys:String>
+    <sys:String x:Key="TK_Ranges" xml:space="preserve">النطاقات</sys:String>
+    <sys:String x:Key="TK_N" xml:space="preserve">N</sys:String>
+    <sys:String x:Key="TK_OutputFolder" xml:space="preserve">مجلد الحفظ</sys:String>
+    <sys:String x:Key="TK_PageSize" xml:space="preserve">مقاس الصفحة</sys:String>
+    <sys:String x:Key="TK_A4" xml:space="preserve">A4</sys:String>
+    <sys:String x:Key="TK_Letter" xml:space="preserve">Letter</sys:String>
+    <sys:String x:Key="TK_FitImage" xml:space="preserve">بحجم الصورة</sys:String>
+    <sys:String x:Key="TK_Margin" xml:space="preserve">الهامش</sys:String>
+    <sys:String x:Key="TK_MarginNone" xml:space="preserve">بدون</sys:String>
+    <sys:String x:Key="TK_MarginSmall" xml:space="preserve">صغير</sys:String>
+    <sys:String x:Key="TK_MarginLarge" xml:space="preserve">كبير</sys:String>
+    <sys:String x:Key="TK_Orientation" xml:space="preserve">الاتجاه</sys:String>
+    <sys:String x:Key="TK_Auto" xml:space="preserve">تلقائي</sys:String>
+    <sys:String x:Key="TK_Portrait" xml:space="preserve">عمودي</sys:String>
+    <sys:String x:Key="TK_Landscape" xml:space="preserve">أفقي</sys:String>
+    <sys:String x:Key="TK_Format" xml:space="preserve">الصيغة</sys:String>
+    <sys:String x:Key="TK_Dpi" xml:space="preserve">الدقة (DPI)</sys:String>
+    <sys:String x:Key="TK_Quality" xml:space="preserve">جودة JPG</sys:String>
+    <sys:String x:Key="TK_Level" xml:space="preserve">مستوى الضغط</sys:String>
+    <sys:String x:Key="TK_Low" xml:space="preserve">منخفض (أفضل جودة)</sys:String>
+    <sys:String x:Key="TK_Medium" xml:space="preserve">متوسط (موصى به)</sys:String>
+    <sys:String x:Key="TK_High" xml:space="preserve">عالٍ (أصغر حجم)</sys:String>
+    <sys:String x:Key="TK_SizeResult" xml:space="preserve">قبل: {0}   بعد: {1}   (أصغر بنسبة {2}%)</sys:String>
+    <sys:String x:Key="TK_SizeNoGain" xml:space="preserve">قبل: {0}   بعد: {1}   — الملف مضغوط جيداً بالفعل</sys:String>
+    <sys:String x:Key="TK_Protect" xml:space="preserve">إضافة كلمة مرور</sys:String>
+    <sys:String x:Key="TK_Unprotect" xml:space="preserve">إزالة كلمة المرور</sys:String>
+    <sys:String x:Key="TK_NewPassword" xml:space="preserve">كلمة المرور الجديدة</sys:String>
+    <sys:String x:Key="TK_ConfirmPassword" xml:space="preserve">تأكيد كلمة المرور</sys:String>
+    <sys:String x:Key="TK_CurrentPassword" xml:space="preserve">كلمة المرور الحالية</sys:String>
+    <sys:String x:Key="TK_PwdMismatch" xml:space="preserve">كلمتا المرور غير متطابقتين.</sys:String>
+    <sys:String x:Key="TK_PwdEmpty" xml:space="preserve">الرجاء إدخال كلمة مرور.</sys:String>
+    <sys:String x:Key="TK_NotEncrypted" xml:space="preserve">هذا الملف غير محمي بكلمة مرور.</sys:String>
+    <sys:String x:Key="TK_Organize_Hint" xml:space="preserve">اسحب الصفحات لإعادة ترتيبها. حدّد صفحات ثم دوّرها أو كررها أو احذفها.</sys:String>
+    <sys:String x:Key="TK_SaveAs" xml:space="preserve">حفظ باسم…</sys:String>
+    <sys:String x:Key="TK_SelectAll" xml:space="preserve">تحديد الكل</sys:String>
+    <sys:String x:Key="TK_InvalidRange" xml:space="preserve">نطاق صفحات غير صالح: {0}</sys:String>
+    <sys:String x:Key="TK_Selected" xml:space="preserve">{0} محددة</sys:String>
+    <sys:String x:Key="Print_Title" xml:space="preserve">طباعة</sys:String>
+    <sys:String x:Key="Print_Fit" xml:space="preserve">ملاءمة الصفحة</sys:String>
+    <sys:String x:Key="Print_Printing" xml:space="preserve">جارٍ طباعة {0} صفحة…</sys:String>
+    <sys:String x:Key="Print_Sent" xml:space="preserve">أُرسلت {0} صفحة إلى الطابعة.</sys:String>
+    <sys:String x:Key="Err_Unknown" xml:space="preserve">حدث خطأ غير متوقع. حاول مرة أخرى.</sys:String>
+    <sys:String x:Key="Err_FileNotFound" xml:space="preserve">الملف غير موجود أو تعذّر فتحه.</sys:String>
+    <sys:String x:Key="Err_InvalidFormat" xml:space="preserve">هذا الملف ليس PDF صالحاً أو أنه تالف.</sys:String>
+    <sys:String x:Key="Err_UnsupportedSecurity" xml:space="preserve">يستخدم هذا الملف طريقة حماية غير مدعومة.</sys:String>
+    <sys:String x:Key="Err_PageLoadFailed" xml:space="preserve">تعذّر تحميل الصفحة {0}.</sys:String>
+    <sys:String x:Key="Err_OpenFailed" xml:space="preserve">تعذّر فتح الملف للتعديل.</sys:String>
+    <sys:String x:Key="Err_KeepOnePage" xml:space="preserve">يجب أن يحتوي الملف على صفحة واحدة على الأقل.</sys:String>
+    <sys:String x:Key="Err_PageNotFound" xml:space="preserve">الصفحة {0} غير موجودة.</sys:String>
+    <sys:String x:Key="Err_NothingToMerge" xml:space="preserve">لا يوجد شيء لدمجه.</sys:String>
+    <sys:String x:Key="Err_NoImages" xml:space="preserve">لا توجد صور للتحويل.</sys:String>
+    <sys:String x:Key="Err_InvalidSplitSize" xml:space="preserve">يجب أن تكون N واحداً أو أكثر.</sys:String>
+    <sys:String x:Key="Err_EmptyPassword" xml:space="preserve">الرجاء إدخال كلمة مرور.</sys:String>
+    <sys:String x:Key="Err_ImageUnsupported" xml:space="preserve">الصورة &quot;{0}&quot; بصيغة لا يستطيع ويندوز قراءتها.</sys:String>
+    <sys:String x:Key="Err_Internal" xml:space="preserve">خطأ داخلي. حاول مرة أخرى.</sys:String>
+    <sys:String x:Key="Err_Access" xml:space="preserve">تم رفض الوصول إلى الملف. قد يكون مفتوحاً في برنامج آخر أو للقراءة فقط.</sys:String>
+    <sys:String x:Key="Err_Io" xml:space="preserve">تعذّرت قراءة الملف أو كتابته.</sys:String>
+    <sys:String x:Key="Bm_Title" xml:space="preserve">علاماتي</sys:String>
+    <sys:String x:Key="Bm_Outline" xml:space="preserve">فهرس المستند</sys:String>
+    <sys:String x:Key="Bm_Add" xml:space="preserve">إضافة علامة لهذه الصفحة (Ctrl+B)</sys:String>
+    <sys:String x:Key="Bm_Default" xml:space="preserve">صفحة {0}</sys:String>
+    <sys:String x:Key="Bm_Rename" xml:space="preserve">إعادة تسمية</sys:String>
+    <sys:String x:Key="Bm_Delete" xml:space="preserve">حذف</sys:String>
+    <sys:String x:Key="Bm_Empty" xml:space="preserve">لا توجد علامات بعد. اضغط + أو Ctrl+B لإضافة علامة للصفحة الحالية.</sys:String>
+    <sys:String x:Key="Bm_NamePrompt" xml:space="preserve">اسم العلامة</sys:String>
+    <sys:String x:Key="Bm_Added" xml:space="preserve">تمت إضافة العلامة</sys:String>
+    <sys:String x:Key="Status_Restored" xml:space="preserve">تمت استعادة تعليقاتك وهي قابلة للتعديل.</sys:String>
+    <sys:String x:Key="Layout_BookRtl" xml:space="preserve">كتاب من اليمين لليسار (عربي)</sys:String>
+    <sys:String x:Key="Ann_Font" xml:space="preserve">الخط</sys:String>
+    <sys:String x:Key="Print_Printer" xml:space="preserve">الطابعة</sys:String>
+    <sys:String x:Key="Print_Range" xml:space="preserve">الصفحات</sys:String>
+    <sys:String x:Key="Print_All" xml:space="preserve">الكل</sys:String>
+    <sys:String x:Key="Print_Current" xml:space="preserve">الصفحة الحالية</sys:String>
+    <sys:String x:Key="Print_Custom" xml:space="preserve">مخصص</sys:String>
+    <sys:String x:Key="Print_Copies" xml:space="preserve">عدد النسخ</sys:String>
+    <sys:String x:Key="Print_Orientation" xml:space="preserve">الاتجاه</sys:String>
+    <sys:String x:Key="Print_Scale" xml:space="preserve">الحجم</sys:String>
+    <sys:String x:Key="Print_Actual" xml:space="preserve">الحجم الفعلي (100%)</sys:String>
+    <sys:String x:Key="Print_Go" xml:space="preserve">طباعة</sys:String>
+    <sys:String x:Key="Print_NoPrinter" xml:space="preserve">لا توجد طابعة مثبتة.</sys:String>
+    <sys:String x:Key="Print_Ready" xml:space="preserve">سيتم طباعة {0} صفحة.</sys:String>
+    <sys:String x:Key="Print_Auto" xml:space="preserve">تلقائي (حسب كل صفحة)</sys:String>
+    <sys:String x:Key="Print_Portrait" xml:space="preserve">طولي</sys:String>
+    <sys:String x:Key="Print_Landscape" xml:space="preserve">عرضي</sys:String>
+    <sys:String x:Key="Set_Portable" xml:space="preserve">نسخة محمولة</sys:String>
+    <sys:String x:Key="Set_PortableNote" xml:space="preserve">نسخة محمولة: الإعدادات والتوقيعات والعلامات محفوظة في {0}. لا تغيّر أي إعدادات في ويندوز.</sys:String>
+    <sys:String x:Key="Print_BadCopies" xml:space="preserve">عدد النسخ يجب أن يكون رقماً من 1 إلى 99.</sys:String>
+</ResourceDictionary>
